@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  --color-snapdeal: #e40046;
+  --color-snapdeal-dark: #c4003c;
+  --color-snapdeal-soft: #fff0f4;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f7f7f7;
+  color: #212121;
+}
